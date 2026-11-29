@@ -3,8 +3,9 @@ interface Props {
   title: string;
 }
 
-import { ViewTransitions } from 'astro:transitions';
+import { ClientRouter } from 'astro:transitions';
 import Hamburger from '../components/Hamburger.astro';
+import '../styles/global.css';
 
 const { title } = Astro.props;
 
@@ -28,7 +29,7 @@ const menuItems = [
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
     <title>{title}</title>
-    <ViewTransitions />
+    <ClientRouter />
 
     <script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=686056b5e8c88300192dd0a2&product=inline-share-buttons&source=platform" async="async"></script>
   </head>
